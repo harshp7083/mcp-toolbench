@@ -1,0 +1,3 @@
+This is my MCP assignment.
+My name is Harsh.
+MCP allows an LLM to interact with external tools.
